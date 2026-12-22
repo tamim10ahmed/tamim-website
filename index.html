@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamim</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10131d;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 10px;background:#191f30}
+h1{font-size:38px;color:#55d6be;margin:5px}
+main{max-width:650px;margin:30px auto;padding:18px}
+.card{background:#20283a;padding:20px;border-radius:15px;margin:15px 0}
+input,button{width:100%;padding:14px;margin:8px 0;border:0;border-radius:8px}
+button{background:#55d6be;color:#10131d;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{text-align:center;background:#29354b;padding:25px 5px;border-radius:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>TAMIM</h1>
+<p>My Personal Space</p>
+</header>
+<main>
+<div class="card" id="login">
+<h2>Welcome to Tamim</h2>
+<p>Login to your personal space</p>
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<p id="message"></p>
+</div>
+<div id="dashboard" hidden>
+<div class="card">
+<h2>Welcome to Tamim ❤️</h2>
+<p>Your personal storage</p>
+</div>
+<div class="grid">
+<div class="item">📷<p>Photos</p></div>
+<div class="item">🎬<p>Videos</p></div>
+<div class="item">📁<p>Files</p></div>
+<div class="item">📝<p>Notes</p></div>
+</div>
+<button onclick="logout()">Logout</button>
+</div>
+</main>
+<script>
+function login(){
+document.getElementById('message').textContent=
+'এটি এখন শুধু ডিজাইনের নমুনা। নিরাপদ লগইন এখনো যুক্ত করা হয়নি।';
+}
+function logout(){
+document.getElementById('dashboard').hidden=true;
+document.getElementById('login').hidden=false;
+}
+</script>
+</body>
+</html>
